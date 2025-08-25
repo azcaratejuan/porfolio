@@ -1,22 +1,43 @@
+---
+import Header from '../components/Header.astro';
+import "../styles/global.css";
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Juan Camilo Azcarate Cadenas | Desarrollador Web | Ingeniero de Sistemas</title>
+		<meta name="description" content="Portafolio de Juan Camilo Azcarate Cadenas, desarrollador web e ingeniero de sistemas." />
 	</head>
 	<body>
+
+<div class="relative h-full w-full bg-slate-950"><div class="absolute bottom-0 left-[-20%] right-0 top-[-10%] h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle_farthest-side,rgba(255,0,182,.15),rgba(255,255,255,0))]"></div><div class="absolute bottom-0 right-[-20%] top-[-10%] h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle_farthest-side,rgba(255,0,182,.15),rgba(255,255,255,0))]"></div></div>
+		<Header />
 		<slot />
+
 	</body>
 </html>
 
-<style>
-	html,
+<style is:global>
+	:root
+	{
+		color-scheme: light dark;
+	}
+
+	html{
+		
+		font-family: system-ui,  sans-serif;
+	}
 	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
+		background: #050505;
+		display: flex;
+		min-height: 100vh;
+		flex-direction: column;
+
+
 	}
 </style>

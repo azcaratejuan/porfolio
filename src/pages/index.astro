@@ -1,11 +1,42 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Badge from '../components/Badge.astro';
+import astroLogo from '../assets/astro.svg';
+import GitHubIcon from '../Icons/GitHubIcon.astro';
+import LinkedinIcon from '../Icons/LinkedinIcon.astro';
+import SocialPill from '../components/SocialPill.astro';
 ---
 
 <Layout>
-	<Welcome />
+<main>
+
+    <section class="w-full lg:w-[720px] mx-auto py-34 gap-x-4 pb-3"> 
+     <img
+      class="h-15"
+      src={astroLogo.src}
+      alt="Astro Logo"
+     />
+
+    <h1 class="text-white text-6xl font-bold flex flex-row">
+         Hola, Soy juan camilo<div class="flex justify-center items-center ml-1 mt-5 py-1">
+         <Badge>Disponible</Badge></div>
+    </h1>
+    <h2 class="text-2xl opacity-80 text-wrap">
+        <span class="opacity-95">Soy un </span><span class="text-red-200">desarrollador web</span>,
+         <span class="text-yellow-200">Ingeniero de sistemas</span>
+        <span class="opacity-80">y me especializo en frontend.</span>
+    </h2>
+    <nav class="flex gap-x-2 py-2">
+
+          <SocialPill href="https://github.com/azcaratejuan">
+            <GitHubIcon class="size-6"/>GitHub
+            </SocialPill>
+
+          <SocialPill href="https://www.linkedin.com/in/juan-camilo-azcarate-cadenas-722236272/">
+            <LinkedinIcon class="size-6" />LinkedIn
+          </SocialPill>
+        </nav>
+
+  </section>
+</main>
 </Layout>
